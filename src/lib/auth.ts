@@ -17,7 +17,7 @@ if (process.env.NODE_ENV !== "production") {
   globalForMongo.mongoClient = client;
 }
 
-const db = client.db("jammu-pyq-auth");
+const db = client.db("next-template-demo-auth");
 
 export const auth = betterAuth({
   database: mongodbAdapter(db, {
